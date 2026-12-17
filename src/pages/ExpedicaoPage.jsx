@@ -1,4 +1,4 @@
-import { Link, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
 import { motion } from "framer-motion";
 import { expedicoes, VIDEO_PADRAO } from "../data/expedicoes";
 import { getFormularioExpedicao } from "../data/formulariosExpedicoes";
@@ -356,6 +356,10 @@ export default function ExpedicaoPage() {
   const expedicao = expedicoes.find((e) => e.slug === slug);
 
   if (!expedicao) return <NotFound />;
+
+  if (expedicao.ativa === false) {
+    return <Navigate to="/#expedicoes" replace />;
+  }
 
   const emBreve = expedicao.status === "em-breve";
   const esgotada = expedicao.status === "esgotada";
