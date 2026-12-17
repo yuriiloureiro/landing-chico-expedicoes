@@ -135,6 +135,7 @@ const PORQUE_LENCOIS = {
 export const expedicoes = [
   {
     slug: "tailandia-festival-das-lanternas-2026",
+    ativa: false,
     nome: "Tailândia — Festival das Lanternas",
     nomeCurto: "Festival das Lanternas",
     ano: 2026,
@@ -199,6 +200,7 @@ export const expedicoes = [
 
   {
     slug: "tailandia-carnaval-2027",
+    ativa: false,
     nome: "Tailândia — Carnaval",
     nomeCurto: "Tailândia no Carnaval",
     ano: 2027,
@@ -449,6 +451,7 @@ export const expedicoes = [
 
   {
     slug: "filipinas-2027",
+    ativa: false,
     nome: "Filipinas",
     nomeCurto: "Filipinas",
     ano: 2027,
@@ -723,6 +726,7 @@ export const expedicoes = [
 
   {
     slug: "trekking-lencois-maranhenses-2027",
+    ativa: false,
     nome: "Trekking Lençóis Maranhenses",
     nomeCurto: "Lençóis Maranhenses",
     ano: 2027,

@@ -56,11 +56,13 @@ export default function Expedicoes() {
         </ScrollReveal>
 
         <div className="expedicoes-grid">
-          {expedicoes.map((e, i) => (
-            <ScrollReveal as="div" key={e.slug} delay={(i % 3) * 0.1}>
-              <Card e={e} />
-            </ScrollReveal>
-          ))}
+          {expedicoes
+            .filter((e) => e.ativa !== false)
+            .map((e, i) => (
+              <ScrollReveal as="div" key={e.slug} delay={(i % 3) * 0.1}>
+                <Card e={e} />
+              </ScrollReveal>
+            ))}
         </div>
 
         <ScrollReveal as="p" className="expedicoes-nota">
